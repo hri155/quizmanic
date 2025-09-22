@@ -1,0 +1,1102 @@
+[
+  {
+    "category": "mathematics",
+    "question": "What is 1 + 6?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "10"
+    ],
+    "correct_answer": "7"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 2 + 7?",
+    "options": [
+      "9",
+      "10",
+      "7",
+      "12"
+    ],
+    "correct_answer": "9"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 3 + 8?",
+    "options": [
+      "11",
+      "12",
+      "9",
+      "14"
+    ],
+    "correct_answer": "11"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 4 + 9?",
+    "options": [
+      "13",
+      "14",
+      "11",
+      "16"
+    ],
+    "correct_answer": "13"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 5 + 10?",
+    "options": [
+      "15",
+      "16",
+      "13",
+      "18"
+    ],
+    "correct_answer": "15"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 6 + 11?",
+    "options": [
+      "17",
+      "18",
+      "15",
+      "20"
+    ],
+    "correct_answer": "17"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 7 + 12?",
+    "options": [
+      "19",
+      "20",
+      "17",
+      "22"
+    ],
+    "correct_answer": "19"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 8 + 13?",
+    "options": [
+      "21",
+      "22",
+      "19",
+      "24"
+    ],
+    "correct_answer": "21"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 9 + 14?",
+    "options": [
+      "23",
+      "24",
+      "21",
+      "26"
+    ],
+    "correct_answer": "23"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 10 + 15?",
+    "options": [
+      "25",
+      "26",
+      "23",
+      "28"
+    ],
+    "correct_answer": "25"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 11 + 16?",
+    "options": [
+      "27",
+      "28",
+      "25",
+      "30"
+    ],
+    "correct_answer": "27"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 12 + 17?",
+    "options": [
+      "29",
+      "30",
+      "27",
+      "32"
+    ],
+    "correct_answer": "29"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 13 + 18?",
+    "options": [
+      "31",
+      "32",
+      "29",
+      "34"
+    ],
+    "correct_answer": "31"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 14 + 19?",
+    "options": [
+      "33",
+      "34",
+      "31",
+      "36"
+    ],
+    "correct_answer": "33"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 15 + 20?",
+    "options": [
+      "35",
+      "36",
+      "33",
+      "38"
+    ],
+    "correct_answer": "35"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 16 + 21?",
+    "options": [
+      "37",
+      "38",
+      "35",
+      "40"
+    ],
+    "correct_answer": "37"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 17 + 22?",
+    "options": [
+      "39",
+      "40",
+      "37",
+      "42"
+    ],
+    "correct_answer": "39"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 18 + 23?",
+    "options": [
+      "41",
+      "42",
+      "39",
+      "44"
+    ],
+    "correct_answer": "41"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 19 + 24?",
+    "options": [
+      "43",
+      "44",
+      "41",
+      "46"
+    ],
+    "correct_answer": "43"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 20 + 25?",
+    "options": [
+      "45",
+      "46",
+      "43",
+      "48"
+    ],
+    "correct_answer": "45"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 11 - 1?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 12 - 2?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 13 - 3?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 14 - 4?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 15 - 5?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 16 - 6?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 17 - 7?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 18 - 8?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 19 - 9?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 20 - 10?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 21 - 11?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 22 - 12?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 23 - 13?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 24 - 14?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 25 - 15?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 26 - 16?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 27 - 17?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 28 - 18?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 29 - 19?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 30 - 20?",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 1 \u00d7 2?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "5"
+    ],
+    "correct_answer": "2"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 2 \u00d7 2?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "7"
+    ],
+    "correct_answer": "4"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 3 \u00d7 2?",
+    "options": [
+      "6",
+      "7",
+      "4",
+      "9"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 4 \u00d7 2?",
+    "options": [
+      "8",
+      "9",
+      "6",
+      "11"
+    ],
+    "correct_answer": "8"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 5 \u00d7 2?",
+    "options": [
+      "10",
+      "11",
+      "8",
+      "13"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 6 \u00d7 2?",
+    "options": [
+      "12",
+      "13",
+      "10",
+      "15"
+    ],
+    "correct_answer": "12"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 7 \u00d7 2?",
+    "options": [
+      "14",
+      "15",
+      "12",
+      "17"
+    ],
+    "correct_answer": "14"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 8 \u00d7 2?",
+    "options": [
+      "16",
+      "17",
+      "14",
+      "19"
+    ],
+    "correct_answer": "16"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 9 \u00d7 2?",
+    "options": [
+      "18",
+      "19",
+      "16",
+      "21"
+    ],
+    "correct_answer": "18"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 10 \u00d7 2?",
+    "options": [
+      "20",
+      "21",
+      "18",
+      "23"
+    ],
+    "correct_answer": "20"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 11 \u00d7 2?",
+    "options": [
+      "22",
+      "23",
+      "20",
+      "25"
+    ],
+    "correct_answer": "22"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 12 \u00d7 2?",
+    "options": [
+      "24",
+      "25",
+      "22",
+      "27"
+    ],
+    "correct_answer": "24"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 13 \u00d7 2?",
+    "options": [
+      "26",
+      "27",
+      "24",
+      "29"
+    ],
+    "correct_answer": "26"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 14 \u00d7 2?",
+    "options": [
+      "28",
+      "29",
+      "26",
+      "31"
+    ],
+    "correct_answer": "28"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 15 \u00d7 2?",
+    "options": [
+      "30",
+      "31",
+      "28",
+      "33"
+    ],
+    "correct_answer": "30"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 16 \u00d7 2?",
+    "options": [
+      "32",
+      "33",
+      "30",
+      "35"
+    ],
+    "correct_answer": "32"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 17 \u00d7 2?",
+    "options": [
+      "34",
+      "35",
+      "32",
+      "37"
+    ],
+    "correct_answer": "34"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 18 \u00d7 2?",
+    "options": [
+      "36",
+      "37",
+      "34",
+      "39"
+    ],
+    "correct_answer": "36"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 19 \u00d7 2?",
+    "options": [
+      "38",
+      "39",
+      "36",
+      "41"
+    ],
+    "correct_answer": "38"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 20 \u00d7 2?",
+    "options": [
+      "40",
+      "41",
+      "38",
+      "43"
+    ],
+    "correct_answer": "40"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 4 \u00f7 2?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_answer": "2"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 6 \u00f7 2?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correct_answer": "3"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 8 \u00f7 2?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correct_answer": "4"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 10 \u00f7 2?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correct_answer": "5"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 12 \u00f7 2?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 14 \u00f7 2?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correct_answer": "7"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 16 \u00f7 2?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correct_answer": "8"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 18 \u00f7 2?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "correct_answer": "9"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 20 \u00f7 2?",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "12"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 22 \u00f7 2?",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "13"
+    ],
+    "correct_answer": "11"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 24 \u00f7 2?",
+    "options": [
+      "12",
+      "13",
+      "11",
+      "14"
+    ],
+    "correct_answer": "12"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 26 \u00f7 2?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "15"
+    ],
+    "correct_answer": "13"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 28 \u00f7 2?",
+    "options": [
+      "14",
+      "15",
+      "13",
+      "16"
+    ],
+    "correct_answer": "14"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 30 \u00f7 2?",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "17"
+    ],
+    "correct_answer": "15"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is 32 \u00f7 2?",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "18"
+    ],
+    "correct_answer": "16"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a1?",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correct_answer": "1"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a4?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_answer": "2"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a9?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correct_answer": "3"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a16?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correct_answer": "4"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a25?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correct_answer": "5"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a36?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a49?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correct_answer": "7"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a64?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correct_answer": "8"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a81?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "correct_answer": "9"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is \u221a100?",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "12"
+    ],
+    "correct_answer": "10"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (1 + 2) \u00d7 3?",
+    "options": [
+      "9",
+      "10",
+      "7",
+      "12"
+    ],
+    "correct_answer": "9"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (2 + 2) \u00d7 3?",
+    "options": [
+      "12",
+      "13",
+      "10",
+      "15"
+    ],
+    "correct_answer": "12"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (3 + 2) \u00d7 3?",
+    "options": [
+      "15",
+      "16",
+      "13",
+      "18"
+    ],
+    "correct_answer": "15"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (4 + 2) \u00d7 3?",
+    "options": [
+      "18",
+      "19",
+      "16",
+      "21"
+    ],
+    "correct_answer": "18"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (5 + 2) \u00d7 3?",
+    "options": [
+      "21",
+      "22",
+      "19",
+      "24"
+    ],
+    "correct_answer": "21"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (6 + 2) \u00d7 3?",
+    "options": [
+      "24",
+      "25",
+      "22",
+      "27"
+    ],
+    "correct_answer": "24"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (7 + 2) \u00d7 3?",
+    "options": [
+      "27",
+      "28",
+      "25",
+      "30"
+    ],
+    "correct_answer": "27"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (8 + 2) \u00d7 3?",
+    "options": [
+      "30",
+      "31",
+      "28",
+      "33"
+    ],
+    "correct_answer": "30"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (9 + 2) \u00d7 3?",
+    "options": [
+      "33",
+      "34",
+      "31",
+      "36"
+    ],
+    "correct_answer": "33"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (10 + 2) \u00d7 3?",
+    "options": [
+      "36",
+      "37",
+      "34",
+      "39"
+    ],
+    "correct_answer": "36"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (11 + 2) \u00d7 3?",
+    "options": [
+      "39",
+      "40",
+      "37",
+      "42"
+    ],
+    "correct_answer": "39"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (12 + 2) \u00d7 3?",
+    "options": [
+      "42",
+      "43",
+      "40",
+      "45"
+    ],
+    "correct_answer": "42"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (13 + 2) \u00d7 3?",
+    "options": [
+      "45",
+      "46",
+      "43",
+      "48"
+    ],
+    "correct_answer": "45"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (14 + 2) \u00d7 3?",
+    "options": [
+      "48",
+      "49",
+      "46",
+      "51"
+    ],
+    "correct_answer": "48"
+  },
+  {
+    "category": "mathematics",
+    "question": "What is (15 + 2) \u00d7 3?",
+    "options": [
+      "51",
+      "52",
+      "49",
+      "54"
+    ],
+    "correct_answer": "51"
+  }
+]

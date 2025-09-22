@@ -1,0 +1,243 @@
+[
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: ABRIDGE",
+    "options": ["Lengthen", "Shorten", "Complicate", "Announce"],
+    "correct_answer": "Shorten"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: CANDID",
+    "options": ["Secretive", "Honest", "Careful", "Hostile"],
+    "correct_answer": "Honest"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: PRUDENT",
+    "options": ["Reckless", "Cautious", "Lazy", "Talkative"],
+    "correct_answer": "Cautious"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: LETHARGIC",
+    "options": ["Energetic", "Sleepy", "Cheerful", "Brief"],
+    "correct_answer": "Sleepy"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: SCARCE",
+    "options": ["Rare", "Plentiful", "Absent", "Hidden"],
+    "correct_answer": "Plentiful"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: OBSCURE",
+    "options": ["Vague", "Famous", "Hidden", "Dim"],
+    "correct_answer": "Famous"
+  },
+  {
+    "category": "english",
+    "question": "Choose the word that best fits the definition: 'short story teaching a moral'",
+    "options": ["Epic", "Fable", "Ode", "Novel"],
+    "correct_answer": "Fable"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: MITIGATE",
+    "options": ["Worsen", "Reduce", "Ignore", "Predict"],
+    "correct_answer": "Reduce"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: EMPATHY",
+    "options": ["Sympathy", "Apathy", "Enmity", "Irony"],
+    "correct_answer": "Sympathy"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: TRANSIENT",
+    "options": ["Fleeting", "Permanent", "Passing", "Momentary"],
+    "correct_answer": "Permanent"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: SCRUTINIZE",
+    "options": ["Glance", "Avoid", "Examine", "Tolerate"],
+    "correct_answer": "Examine"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: BENEVOLENT",
+    "options": ["Cruel", "Kind", "Greedy", "Tricky"],
+    "correct_answer": "Kind"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: IMMINENT",
+    "options": ["Impending", "Distant", "Looming", "Near"],
+    "correct_answer": "Distant"
+  },
+  {
+    "category": "english",
+    "question": "Choose the word closest in meaning to: CONCISE",
+    "options": ["Lengthy", "Brief", "Confusing", "Poetic"],
+    "correct_answer": "Brief"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: AMBIGUOUS",
+    "options": ["Clear", "Vague", "Simple", "Exact"],
+    "correct_answer": "Vague"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: HOSTILE",
+    "options": ["Friendly", "Fierce", "Distant", "Formal"],
+    "correct_answer": "Friendly"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: PROLIFIC",
+    "options": ["Unproductive", "Fruitful", "Tiny", "Unique"],
+    "correct_answer": "Fruitful"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best synonym for: DERIVE",
+    "options": ["Invent", "Obtain", "Destroy", "Hide"],
+    "correct_answer": "Obtain"
+  },
+  {
+    "category": "english",
+    "question": "Choose the word that best completes the definition: 'a person who doubts accepted opinions' = ______",
+    "options": ["Scholar", "Skeptic", "Prophet", "Novice"],
+    "correct_answer": "Skeptic"
+  },
+  {
+    "category": "english",
+    "question": "Choose the best antonym for: SUPERFICIAL",
+    "options": ["Shallow", "Deep", "Smooth", "Light"],
+    "correct_answer": "Deep"
+  },
+
+  {
+    "category": "english",
+    "question": "Fill in the blank: She _____ to the store every Saturday.",
+    "options": ["go", "goes", "going", "gone"],
+    "correct_answer": "goes"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: If I _____ more time, I would learn Spanish.",
+    "options": ["have", "had", "am having", "will have"],
+    "correct_answer": "had"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: The cake was eaten _____ the children.",
+    "options": ["by", "from", "to", "of"],
+    "correct_answer": "by"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: He has lived here _____ 2018.",
+    "options": ["for", "since", "from", "by"],
+    "correct_answer": "since"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: They were late because the bus _____.",
+    "options": ["has broken down", "broke down", "is breaking down", "breaks down"],
+    "correct_answer": "broke down"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Neither the teacher nor the students _____ ready.",
+    "options": ["was", "were", "is", "be"],
+    "correct_answer": "were"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: I prefer tea _____ coffee.",
+    "options": ["than", "over", "to", "with"],
+    "correct_answer": "to"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: By the time we arrived, the film _____.",
+    "options": ["has started", "had started", "starts", "was starting"],
+    "correct_answer": "had started"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: She is interested _____ learning Japanese.",
+    "options": ["to", "for", "in", "on"],
+    "correct_answer": "in"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: The book, along with the notes, _____ on the desk.",
+    "options": ["are", "were", "is", "be"],
+    "correct_answer": "is"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Let’s wait until he _____ the report.",
+    "options": ["finish", "finishes", "finished", "finishing"],
+    "correct_answer": "finishes"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: I wish I _____ taller.",
+    "options": ["am", "were", "was", "be"],
+    "correct_answer": "were"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Hardly _____ the bell rung when the class began.",
+    "options": ["has", "had", "have", "having"],
+    "correct_answer": "had"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: We look forward _____ from you soon.",
+    "options": ["to hear", "hearing", "to hearing", "hear"],
+    "correct_answer": "to hearing"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: He is the _____ of the two brothers.",
+    "options": ["tall", "taller", "tallest", "most tall"],
+    "correct_answer": "taller"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Not only _____ the project, but she also presented it.",
+    "options": ["did she complete", "she completed", "completed she", "she did complete"],
+    "correct_answer": "did she complete"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: The committee _____ to announce its decision tomorrow.",
+    "options": ["plan", "plans", "planning", "planned"],
+    "correct_answer": "plans"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Each of the players _____ a new jersey.",
+    "options": ["need", "needs", "are needing", "have needed"],
+    "correct_answer": "needs"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: Had I known, I _____ you earlier.",
+    "options": ["will call", "would call", "would have called", "called"],
+    "correct_answer": "would have called"
+  },
+  {
+    "category": "english",
+    "question": "Fill in the blank: This is the place _____ we first met.",
+    "options": ["which", "that", "where", "what"],
+    "correct_answer": "where"
+  }
+]

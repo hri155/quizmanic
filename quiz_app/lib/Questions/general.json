@@ -1,0 +1,866 @@
+[
+  {
+    "category": "general",
+    "question": "What is the capital of France?",
+    "options": ["Madrid", "Paris", "Rome", "Berlin"],
+    "correct_answer": "Paris"
+  },
+  {
+    "category": "general",
+    "question": "How many continents are there on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "7"
+  },
+  {
+    "category": "general",
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+    "correct_answer": "Mars"
+  },
+  {
+    "category": "general",
+    "question": "What gas do plants primarily absorb for photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "category": "general",
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Vincent van Gogh", "Leonardo da Vinci", "Pablo Picasso", "Claude Monet"],
+    "correct_answer": "Leonardo da Vinci"
+  },
+  {
+    "category": "general",
+    "question": "Which ocean is the largest by surface area?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "correct_answer": "Pacific Ocean"
+  },
+  {
+    "category": "general",
+    "question": "What is H2O commonly known as?",
+    "options": ["Salt", "Water", "Oxygen", "Hydrogen"],
+    "correct_answer": "Water"
+  },
+  {
+    "category": "general",
+    "question": "In which country were the Olympic Games first held in ancient times?",
+    "options": ["Italy", "Greece", "Egypt", "Turkey"],
+    "correct_answer": "Greece"
+  },
+  {
+    "category": "general",
+    "question": "What is the longest river in the world by length?",
+    "options": ["Nile", "Amazon", "Yangtze", "Mississippi"],
+    "correct_answer": "Nile"
+  },
+  {
+    "category": "general",
+    "question": "Which metal is liquid at room temperature?",
+    "options": ["Iron", "Mercury", "Aluminum", "Copper"],
+    "correct_answer": "Mercury"
+  },
+  {
+    "category": "general",
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "options": ["China", "Japan", "Thailand", "South Korea"],
+    "correct_answer": "Japan"
+  },
+  {
+    "category": "general",
+    "question": "How many bones are there in an adult human body?",
+    "options": ["206", "201", "210", "230"],
+    "correct_answer": "206"
+  },
+  {
+    "category": "general",
+    "question": "Which language has the most native speakers worldwide?",
+    "options": ["English", "Mandarin Chinese", "Spanish", "Hindi"],
+    "correct_answer": "Mandarin Chinese"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument measures atmospheric pressure?",
+    "options": ["Thermometer", "Barometer", "Hygrometer", "Altimeter"],
+    "correct_answer": "Barometer"
+  },
+  {
+    "category": "general",
+    "question": "What is the chemical symbol for gold?",
+    "options": ["Ag", "Au", "Pt", "Pb"],
+    "correct_answer": "Au"
+  },
+  {
+    "category": "general",
+    "question": "Which animal is the largest mammal on Earth?",
+    "options": ["African elephant", "Blue whale", "Giraffe", "Hippopotamus"],
+    "correct_answer": "Blue whale"
+  },
+  {
+    "category": "general",
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+    "correct_answer": "William Shakespeare"
+  },
+  {
+    "category": "general",
+    "question": "What is the hardest natural substance on Earth?",
+    "options": ["Diamond", "Ruby", "Sapphire", "Quartz"],
+    "correct_answer": "Diamond"
+  },
+  {
+    "category": "general",
+    "question": "Which continent is the Sahara Desert located in?",
+    "options": ["Asia", "Africa", "Australia", "South America"],
+    "correct_answer": "Africa"
+  },
+  {
+    "category": "general",
+    "question": "How many seconds are in one hour?",
+    "options": ["3,600", "6,000", "60,000", "36,000"],
+    "correct_answer": "3,600"
+  },
+  {
+    "category": "general",
+    "question": "What is the primary language spoken in Brazil?",
+    "options": ["Spanish", "Portuguese", "French", "English"],
+    "correct_answer": "Portuguese"
+  },
+  {
+    "category": "general",
+    "question": "Which city hosted the 2016 Summer Olympics?",
+    "options": ["Tokyo", "Rio de Janeiro", "London", "Beijing"],
+    "correct_answer": "Rio de Janeiro"
+  },
+  {
+    "category": "general",
+    "question": "What is the smallest prime number?",
+    "options": ["1", "2", "3", "5"],
+    "correct_answer": "2"
+  },
+  {
+    "category": "general",
+    "question": "Which device is used to measure temperature?",
+    "options": ["Barometer", "Thermometer", "Anemometer", "Seismograph"],
+    "correct_answer": "Thermometer"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+    "correct_answer": "Canberra"
+  },
+  {
+    "category": "general",
+    "question": "In computing, what does 'CPU' stand for?",
+    "options": ["Central Processing Unit", "Computer Personal Unit", "Central Power Utility", "Control Processing Unit"],
+    "correct_answer": "Central Processing Unit"
+  },
+  {
+    "category": "general",
+    "question": "Which blood type is known as the universal donor?",
+    "options": ["O negative", "O positive", "AB positive", "A negative"],
+    "correct_answer": "O negative"
+  },
+  {
+    "category": "general",
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "options": ["50°C", "90°C", "100°C", "110°C"],
+    "correct_answer": "100°C"
+  },
+  {
+    "category": "general",
+    "question": "Who discovered penicillin?",
+    "options": ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Robert Koch"],
+    "correct_answer": "Alexander Fleming"
+  },
+  {
+    "category": "general",
+    "question": "Which country gifted the Statue of Liberty to the United States?",
+    "options": ["Spain", "France", "Italy", "Germany"],
+    "correct_answer": "France"
+  },
+  {
+    "category": "general",
+    "question": "How many players are there on a standard soccer team on the field?",
+    "options": ["9", "10", "11", "12"],
+    "correct_answer": "11"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest internal organ in the human body?",
+    "options": ["Heart", "Liver", "Lungs", "Kidneys"],
+    "correct_answer": "Liver"
+  },
+  {
+    "category": "general",
+    "question": "Which continent has the most countries?",
+    "options": ["Asia", "Europe", "Africa", "South America"],
+    "correct_answer": "Africa"
+  },
+  {
+    "category": "general",
+    "question": "What is the chemical symbol for sodium?",
+    "options": ["Na", "So", "Sn", "Sd"],
+    "correct_answer": "Na"
+  },
+  {
+    "category": "general",
+    "question": "Who is known as the father of computers?",
+    "options": ["Alan Turing", "Bill Gates", "Charles Babbage", "Steve Jobs"],
+    "correct_answer": "Charles Babbage"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument has keys, pedals, and strings?",
+    "options": ["Guitar", "Piano", "Violin", "Flute"],
+    "correct_answer": "Piano"
+  },
+  {
+    "category": "general",
+    "question": "What is the tallest mountain above sea level?",
+    "options": ["K2", "Mount Everest", "Kangchenjunga", "Lhotse"],
+    "correct_answer": "Mount Everest"
+  },
+  {
+    "category": "general",
+    "question": "In which galaxy is our Solar System located?",
+    "options": ["Andromeda", "Triangulum", "Milky Way", "Whirlpool"],
+    "correct_answer": "Milky Way"
+  },
+  {
+    "category": "general",
+    "question": "Which vitamin is produced when human skin is exposed to sunlight?",
+    "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+    "correct_answer": "Vitamin D"
+  },
+  {
+    "category": "general",
+    "question": "What currency is used in Japan?",
+    "options": ["Yuan", "Yen", "Won", "Dollar"],
+    "correct_answer": "Yen"
+  },
+  {
+    "category": "general",
+    "question": "Which element has the chemical symbol 'O'?",
+    "options": ["Osmium", "Oxygen", "Oganesson", "Oxide"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "category": "general",
+    "question": "What does WWW stand for in a web address?",
+    "options": ["World Wide Web", "Wide World Web", "Web Wide World", "World Web Wide"],
+    "correct_answer": "World Wide Web"
+  },
+  {
+    "category": "general",
+    "question": "Which country has the maple leaf on its flag?",
+    "options": ["Canada", "Austria", "Denmark", "Switzerland"],
+    "correct_answer": "Canada"
+  },
+  {
+    "category": "general",
+    "question": "How many days are there in a leap year?",
+    "options": ["364", "365", "366", "367"],
+    "correct_answer": "366"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest planet in our Solar System?",
+    "options": ["Saturn", "Jupiter", "Neptune", "Uranus"],
+    "correct_answer": "Jupiter"
+  },
+  {
+    "category": "general",
+    "question": "Which organ pumps blood through the human body?",
+    "options": ["Lungs", "Liver", "Heart", "Pancreas"],
+    "correct_answer": "Heart"
+  },
+  {
+    "category": "general",
+    "question": "Who invented the light bulb (commercially practical)?",
+    "options": ["Nikola Tesla", "Thomas Edison", "Michael Faraday", "James Watt"],
+    "correct_answer": "Thomas Edison"
+  },
+  {
+    "category": "general",
+    "question": "Which country is famous for the pyramids of Giza?",
+    "options": ["Mexico", "Egypt", "Peru", "Iraq"],
+    "correct_answer": "Egypt"
+  },
+  {
+    "category": "general",
+    "question": "What is the freezing point of water in Celsius?",
+    "options": ["0°C", "10°C", "32°C", "−10°C"],
+    "correct_answer": "0°C"
+  },
+  {
+    "category": "general",
+    "question": "Which sport uses a shuttlecock?",
+    "options": ["Tennis", "Badminton", "Squash", "Table Tennis"],
+    "correct_answer": "Badminton"
+  },
+  {
+    "category": "general",
+    "question": "Who wrote 'The Adventures of Tom Sawyer'?",
+    "options": ["Mark Twain", "Ernest Hemingway", "F. Scott Fitzgerald", "John Steinbeck"],
+    "correct_answer": "Mark Twain"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Canada?",
+    "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
+    "correct_answer": "Ottawa"
+  },
+  {
+    "category": "general",
+    "question": "Which gas do humans need to breathe to survive?",
+    "options": ["Nitrogen", "Carbon dioxide", "Oxygen", "Helium"],
+    "correct_answer": "Oxygen"
+  },
+  {
+    "category": "general",
+    "question": "What do bees collect and use to make honey?",
+    "options": ["Pollen", "Nectar", "Water", "Sap"],
+    "correct_answer": "Nectar"
+  },
+  {
+    "category": "general",
+    "question": "Which country is also a continent?",
+    "options": ["New Zealand", "Australia", "Iceland", "Greenland"],
+    "correct_answer": "Australia"
+  },
+  {
+    "category": "general",
+    "question": "What is the main language spoken in Argentina?",
+    "options": ["Portuguese", "Spanish", "French", "Italian"],
+    "correct_answer": "Spanish"
+  },
+  {
+    "category": "general",
+    "question": "Which organ is responsible for filtering blood to produce urine?",
+    "options": ["Liver", "Kidneys", "Pancreas", "Spleen"],
+    "correct_answer": "Kidneys"
+  },
+  {
+    "category": "general",
+    "question": "How many stripes are on the flag of the United States?",
+    "options": ["10", "12", "13", "15"],
+    "correct_answer": "13"
+  },
+  {
+    "category": "general",
+    "question": "Which scientist proposed the theory of relativity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Galileo Galilei"],
+    "correct_answer": "Albert Einstein"
+  },
+  {
+    "category": "general",
+    "question": "What is the primary ingredient in guacamole?",
+    "options": ["Tomato", "Avocado", "Cucumber", "Pepper"],
+    "correct_answer": "Avocado"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital city of Italy?",
+    "options": ["Milan", "Rome", "Naples", "Florence"],
+    "correct_answer": "Rome"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument is used to view very small objects like cells?",
+    "options": ["Telescope", "Microscope", "Periscope", "Endoscope"],
+    "correct_answer": "Microscope"
+  },
+  {
+    "category": "general",
+    "question": "Which animal is known as the 'King of the Jungle'?",
+    "options": ["Tiger", "Lion", "Leopard", "Cheetah"],
+    "correct_answer": "Lion"
+  },
+  {
+    "category": "general",
+    "question": "How many letters are there in the English alphabet?",
+    "options": ["24", "26", "28", "30"],
+    "correct_answer": "26"
+  },
+  {
+    "category": "general",
+    "question": "Which famous ship sank in 1912 on its maiden voyage?",
+    "options": ["Lusitania", "Titanic", "Bismarck", "Mayflower"],
+    "correct_answer": "Titanic"
+  },
+  {
+    "category": "general",
+    "question": "What is the chemical symbol for iron?",
+    "options": ["Ir", "Fe", "In", "I"],
+    "correct_answer": "Fe"
+  },
+  {
+    "category": "general",
+    "question": "Which country is famous for the Taj Mahal?",
+    "options": ["Pakistan", "India", "Bangladesh", "Sri Lanka"],
+    "correct_answer": "India"
+  },
+  {
+    "category": "general",
+    "question": "Which planet has the most moons in our Solar System?",
+    "options": ["Earth", "Jupiter", "Saturn", "Uranus"],
+    "correct_answer": "Saturn"
+  },
+  {
+    "category": "general",
+    "question": "How many minutes are in a day?",
+    "options": ["1,140", "1,200", "1,440", "1,560"],
+    "correct_answer": "1,440"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest desert in the world?",
+    "options": ["Sahara", "Arabian", "Gobi", "Antarctic Desert"],
+    "correct_answer": "Antarctic Desert"
+  },
+  {
+    "category": "general",
+    "question": "Which city is known as the 'Big Apple'?",
+    "options": ["Los Angeles", "Chicago", "New York City", "Boston"],
+    "correct_answer": "New York City"
+  },
+  {
+    "category": "general",
+    "question": "What is the main gas found in the Earth's atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"],
+    "correct_answer": "Nitrogen"
+  },
+  {
+    "category": "general",
+    "question": "Which continent is home to the Amazon rainforest?",
+    "options": ["Africa", "Asia", "South America", "Australia"],
+    "correct_answer": "South America"
+  },
+  {
+    "category": "general",
+    "question": "Who painted 'Starry Night'?",
+    "options": ["Vincent van Gogh", "Edvard Munch", "Paul Cézanne", "Henri Matisse"],
+    "correct_answer": "Vincent van Gogh"
+  },
+  {
+    "category": "general",
+    "question": "What is the square root of 64?",
+    "options": ["6", "7", "8", "9"],
+    "correct_answer": "8"
+  },
+  {
+    "category": "general",
+    "question": "Which sea lies between Europe and Africa?",
+    "options": ["Caribbean Sea", "Mediterranean Sea", "Baltic Sea", "Red Sea"],
+    "correct_answer": "Mediterranean Sea"
+  },
+  {
+    "category": "general",
+    "question": "What is the most widely spoken language in the world (including second-language speakers)?",
+    "options": ["English", "Mandarin Chinese", "Spanish", "Arabic"],
+    "correct_answer": "English"
+  },
+  {
+    "category": "general",
+    "question": "Which animal is the fastest land animal?",
+    "options": ["Horse", "Cheetah", "Lion", "Greyhound"],
+    "correct_answer": "Cheetah"
+  },
+  {
+    "category": "general",
+    "question": "How many teeth does a typical adult human have?",
+    "options": ["28", "30", "32", "36"],
+    "correct_answer": "32"
+  },
+  {
+    "category": "general",
+    "question": "What does DNA stand for?",
+    "options": ["Deoxyribonucleic Acid", "Dinucleic Acid", "Deoxyribonitric Acid", "Dioxyribonucleic Acid"],
+    "correct_answer": "Deoxyribonucleic Acid"
+  },
+  {
+    "category": "general",
+    "question": "Which country has the largest population?",
+    "options": ["India", "China", "United States", "Indonesia"],
+    "correct_answer": "India"
+  },
+  {
+    "category": "general",
+    "question": "Which planet is closest to the Sun?",
+    "options": ["Venus", "Mercury", "Earth", "Mars"],
+    "correct_answer": "Mercury"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Egypt?",
+    "options": ["Cairo", "Alexandria", "Giza", "Luxor"],
+    "correct_answer": "Cairo"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument is used to measure wind speed?",
+    "options": ["Hygrometer", "Anemometer", "Barometer", "Thermometer"],
+    "correct_answer": "Anemometer"
+  },
+  {
+    "category": "general",
+    "question": "How many colors are there in a traditional rainbow?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "7"
+  },
+  {
+    "category": "general",
+    "question": "Which country is famous for pizza and pasta?",
+    "options": ["France", "Greece", "Italy", "Spain"],
+    "correct_answer": "Italy"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest land animal?",
+    "options": ["White rhinoceros", "Giraffe", "African bush elephant", "Hippopotamus"],
+    "correct_answer": "African bush elephant"
+  },
+  {
+    "category": "general",
+    "question": "Which scientist formulated the laws of motion and universal gravitation?",
+    "options": ["Albert Einstein", "Isaac Newton", "Galileo Galilei", "Johannes Kepler"],
+    "correct_answer": "Isaac Newton"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Thailand?",
+    "options": ["Phuket", "Chiang Mai", "Bangkok", "Pattaya"],
+    "correct_answer": "Bangkok"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument do you use to measure earthquakes?",
+    "options": ["Seismograph", "Anemometer", "Barograph", "Clinometer"],
+    "correct_answer": "Seismograph"
+  },
+  {
+    "category": "general",
+    "question": "What is the process by which plants make their food?",
+    "options": ["Respiration", "Transpiration", "Photosynthesis", "Fermentation"],
+    "correct_answer": "Photosynthesis"
+  },
+  {
+    "category": "general",
+    "question": "Which is the smallest ocean in the world?",
+    "options": ["Arctic Ocean", "Indian Ocean", "Southern Ocean", "Atlantic Ocean"],
+    "correct_answer": "Arctic Ocean"
+  },
+  {
+    "category": "general",
+    "question": "Which festival is known as the Festival of Lights in India?",
+    "options": ["Holi", "Diwali", "Eid", "Pongal"],
+    "correct_answer": "Diwali"
+  },
+  {
+    "category": "general",
+    "question": "Which planet is known for its rings?",
+    "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+    "correct_answer": "Saturn"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest island in the world?",
+    "options": ["Greenland", "New Guinea", "Borneo", "Madagascar"],
+    "correct_answer": "Greenland"
+  },
+  {
+    "category": "general",
+    "question": "Which organ helps us breathe?",
+    "options": ["Liver", "Lungs", "Kidneys", "Stomach"],
+    "correct_answer": "Lungs"
+  },
+  {
+    "category": "general",
+    "question": "What color do you get by mixing blue and yellow?",
+    "options": ["Green", "Purple", "Orange", "Brown"],
+    "correct_answer": "Green"
+  },
+  {
+    "category": "general",
+    "question": "Which country is home to the Great Barrier Reef?",
+    "options": ["South Africa", "Australia", "Brazil", "Philippines"],
+    "correct_answer": "Australia"
+  },
+  {
+    "category": "general",
+    "question": "How many wheels does a standard car have?",
+    "options": ["2", "3", "4", "6"],
+    "correct_answer": "4"
+  },
+  {
+    "category": "general",
+    "question": "Which fruit is known as the king of fruits in South Asia?",
+    "options": ["Mango", "Banana", "Lychee", "Jackfruit"],
+    "correct_answer": "Mango"
+  },
+  {
+    "category": "general",
+    "question": "What is the nearest star to Earth?",
+    "options": ["Proxima Centauri", "The Sun", "Sirius", "Alpha Centauri A"],
+    "correct_answer": "The Sun"
+  },
+  {
+    "category": "general",
+    "question": "Which country is known for samba and the Amazon rainforest?",
+    "options": ["Colombia", "Brazil", "Venezuela", "Peru"],
+    "correct_answer": "Brazil"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Spain?",
+    "options": ["Barcelona", "Madrid", "Seville", "Valencia"],
+    "correct_answer": "Madrid"
+  },
+  {
+    "category": "general",
+    "question": "Which bird is a universal symbol of peace?",
+    "options": ["Eagle", "Dove", "Swan", "Sparrow"],
+    "correct_answer": "Dove"
+  },
+  {
+    "category": "general",
+    "question": "Which metal is most abundant in Earth's crust?",
+    "options": ["Iron", "Aluminum", "Copper", "Calcium"],
+    "correct_answer": "Aluminum"
+  },
+  {
+    "category": "general",
+    "question": "What is the main ingredient in sushi?",
+    "options": ["Noodles", "Rice", "Tofu", "Bread"],
+    "correct_answer": "Rice"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Bangladesh?",
+    "options": ["Chattogram", "Sylhet", "Dhaka", "Khulna"],
+    "correct_answer": "Dhaka"
+  },
+  {
+    "category": "general",
+    "question": "Which river flows through London?",
+    "options": ["Seine", "Thames", "Danube", "Rhine"],
+    "correct_answer": "Thames"
+  },
+  {
+    "category": "general",
+    "question": "What is the chemical symbol for silver?",
+    "options": ["Si", "Ag", "Sr", "S"],
+    "correct_answer": "Ag"
+  },
+  {
+    "category": "general",
+    "question": "Which planet is known as Earth's twin due to similar size?",
+    "options": ["Venus", "Mars", "Mercury", "Neptune"],
+    "correct_answer": "Venus"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest species of shark?",
+    "options": ["Great white shark", "Whale shark", "Tiger shark", "Hammerhead shark"],
+    "correct_answer": "Whale shark"
+  },
+  {
+    "category": "general",
+    "question": "In which city is the Eiffel Tower located?",
+    "options": ["Paris", "Milan", "Vienna", "Brussels"],
+    "correct_answer": "Paris"
+  },
+  {
+    "category": "general",
+    "question": "Which food group is the main source of energy?",
+    "options": ["Proteins", "Carbohydrates", "Fats", "Vitamins"],
+    "correct_answer": "Carbohydrates"
+  },
+  {
+    "category": "general",
+    "question": "Which country invented paper?",
+    "options": ["India", "China", "Greece", "Egypt"],
+    "correct_answer": "China"
+  },
+  {
+    "category": "general",
+    "question": "What is the main language spoken in Iran?",
+    "options": ["Arabic", "Persian (Farsi)", "Turkish", "Kurdish"],
+    "correct_answer": "Persian (Farsi)"
+  },
+  {
+    "category": "general",
+    "question": "Which animal lives the longest on average?",
+    "options": ["Blue whale", "Galápagos tortoise", "Elephant", "Bowhead whale"],
+    "correct_answer": "Bowhead whale"
+  },
+  {
+    "category": "general",
+    "question": "How many sides does a hexagon have?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": "6"
+  },
+  {
+    "category": "general",
+    "question": "Which continent is the smallest by land area?",
+    "options": ["Europe", "Australia", "Antarctica", "South America"],
+    "correct_answer": "Australia"
+  },
+  {
+    "category": "general",
+    "question": "What is the capital of Germany?",
+    "options": ["Munich", "Frankfurt", "Berlin", "Hamburg"],
+    "correct_answer": "Berlin"
+  },
+  {
+    "category": "general",
+    "question": "Which metal do we need for healthy blood to carry oxygen?",
+    "options": ["Calcium", "Iron", "Zinc", "Magnesium"],
+    "correct_answer": "Iron"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest bone in the human body?",
+    "options": ["Humerus", "Femur", "Tibia", "Pelvis"],
+    "correct_answer": "Femur"
+  },
+  {
+    "category": "general",
+    "question": "Which city is famous for the Colosseum?",
+    "options": ["Athens", "Rome", "Istanbul", "Alexandria"],
+    "correct_answer": "Rome"
+  },
+  {
+    "category": "general",
+    "question": "What do you call animals that only eat plants?",
+    "options": ["Carnivores", "Omnivores", "Herbivores", "Insectivores"],
+    "correct_answer": "Herbivores"
+  },
+  {
+    "category": "general",
+    "question": "Which African country has pyramids older than Egypt's?",
+    "options": ["Ethiopia", "Sudan", "Morocco", "Kenya"],
+    "correct_answer": "Sudan"
+  },
+  {
+    "category": "general",
+    "question": "Which gas is responsible for the fizz in carbonated drinks?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+    "correct_answer": "Carbon dioxide"
+  },
+  {
+    "category": "general",
+    "question": "What is the closest planet to Earth on average?",
+    "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+    "correct_answer": "Mercury"
+  },
+  {
+    "category": "general",
+    "question": "Which Asian country is known as the Land of a Thousand Hills?",
+    "options": ["Nepal", "Bhutan", "Rwanda", "Laos"],
+    "correct_answer": "Rwanda"
+  },
+  {
+    "category": "general",
+    "question": "Which instrument family does the trumpet belong to?",
+    "options": ["Strings", "Woodwinds", "Brass", "Percussion"],
+    "correct_answer": "Brass"
+  },
+  {
+    "category": "general",
+    "question": "What is the largest freshwater lake by volume?",
+    "options": ["Lake Superior", "Lake Baikal", "Lake Victoria", "Caspian Sea"],
+    "correct_answer": "Lake Baikal"
+  },
+  {
+    "category": "general",
+    "question": "Which country has the city of Istanbul?",
+    "options": ["Greece", "Turkey", "Cyprus", "Bulgaria"],
+    "correct_answer": "Turkey"
+  },
+  {
+    "category": "general",
+    "question": "What is the basic unit of life?",
+    "options": ["Tissue", "Cell", "Organ", "Molecule"],
+    "correct_answer": "Cell"
+  },
+  {
+    "category": "general",
+    "question": "Which continent is entirely within the Southern Hemisphere?",
+    "options": ["Africa", "South America", "Australia", "Europe"],
+    "correct_answer": "Australia"
+  },
+  {
+    "category": "general",
+    "question": "What is the national flower of Japan?",
+    "options": ["Lotus", "Cherry blossom", "Rose", "Tulip"],
+    "correct_answer": "Cherry blossom"
+  },
+  {
+    "category": "general",
+    "question": "Which city is the capital of Russia?",
+    "options": ["Moscow", "Saint Petersburg", "Kazan", "Novosibirsk"],
+    "correct_answer": "Moscow"
+  },
+  {
+    "category": "general",
+    "question": "What is the process of water changing from liquid to gas called?",
+    "options": ["Condensation", "Evaporation", "Precipitation", "Sublimation"],
+    "correct_answer": "Evaporation"
+  },
+  {
+    "category": "general",
+    "question": "Which famous scientist wrote 'A Brief History of Time'?",
+    "options": ["Carl Sagan", "Stephen Hawking", "Richard Feynman", "Brian Greene"],
+    "correct_answer": "Stephen Hawking"
+  },
+  {
+    "category": "general",
+    "question": "Which is the smallest country in the world by area?",
+    "options": ["Monaco", "Nauru", "Vatican City", "San Marino"],
+    "correct_answer": "Vatican City"
+  },
+  {
+    "category": "general",
+    "question": "Which natural satellite orbits the Earth?",
+    "options": ["Phobos", "Titan", "Moon", "Europa"],
+    "correct_answer": "Moon"
+  },
+  {
+    "category": "general",
+    "question": "What is the main component of the Sun?",
+    "options": ["Oxygen", "Hydrogen", "Helium", "Carbon"],
+    "correct_answer": "Hydrogen"
+  },
+  {
+    "category": "general",
+    "question": "Which European city is famous for the Acropolis?",
+    "options": ["Rome", "Athens", "Lisbon", "Vienna"],
+    "correct_answer": "Athens"
+  },
+  {
+    "category": "general",
+    "question": "What is the fastest aquatic animal?",
+    "options": ["Sailfish", "Dolphin", "Swordfish", "Tuna"],
+    "correct_answer": "Sailfish"
+  },
+  {
+    "category": "general",
+    "question": "What is the chemical formula for table salt?",
+    "options": ["NaCl", "KCl", "NaF", "CaCl2"],
+    "correct_answer": "NaCl"
+  },
+  {
+    "category": "general",
+    "question": "Which continent is the driest, coldest, and windiest?",
+    "options": ["Arctic", "Antarctica", "Asia", "North America"],
+    "correct_answer": "Antarctica"
+  },
+  {
+    "category": "general",
+    "question": "What is the longest bone in the human body?",
+    "options": ["Femur", "Tibia", "Fibula", "Humerus"],
+    "correct_answer": "Femur"
+  }
+]
